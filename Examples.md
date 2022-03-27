@@ -53,7 +53,7 @@ class {{ Name }} extends BaseObject
 }
 ```
 
-**CLI-command:** `gendata gen -l php -t tempalte.txt -d data.json --rootClassName Gen --prefixClassName Test --suffixClassName Class`
+**CLI-command:** `gendata gen -l php -t template.txt -d data.json --rootClassName Gen --prefixClassName Test --suffixClassName Class`
 
 Generated:
 * File: TestGenClass.php
@@ -182,7 +182,7 @@ type {{ Name.PascalCase }} struct {
 {{ /SPLIT }}
 ```
 
-**CLI-command:** `gendata gen -l php -t tempalte.txt -d data.json --rootClassName Gen`
+**CLI-command:** `gendata gen -l php -t template.txt -d data.json --rootClassName Gen`
 
 Generated:
 * File: gen.go
