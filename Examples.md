@@ -28,7 +28,7 @@ JSON Data:
 }
 ```
 
-## PHP YII2 Example
+## PHP (YII2)
 
 Template: 
 ```
@@ -166,7 +166,7 @@ class TestCoordinatesClass extends BaseObject
 ```
 
 
-## GoLang struct Example
+## GoLang
 
 Template:
 ```
