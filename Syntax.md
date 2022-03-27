@@ -78,7 +78,7 @@ JSON: `{"qwerty_abcdef": 1}`<br />Template: `{{ Properties }}{{ Name }} {{ Type 
 **Key:** `{{ Type.Doc }}`  
 **Description:** Tag no printer. The `Type.Doc` tag is replaced by the type of the object or property. The type is formatted based on the specified programming language or custom documentation type mapping  
 **Example:**  
-PHP Example:<br />JSON: `{"qwerty_abcdef": [1]}`<br />Template: `{{ Properties }}{{ Name }} {{ Type.Doc }}{{ /Properties }}`<br />Result: `qwerty_abcdef int[]`
+Lang: PHP<br />JSON: `{"qwerty_abcdef": [1]}`<br />Template: `{{ Properties }}{{ Name }} {{ Type.Doc }}{{ /Properties }}`<br />Result: `qwerty_abcdef int[]`
 
 
 ### Tag `{{ Type.IsArray }}`
